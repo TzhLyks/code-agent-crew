@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "crew-git": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/git-server.mjs"
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "code-agent-crew-plugins",
+  "description": "Install Code Agent Crew for task planning, review and recovery in Claude Code.",
+  "owner": { "name": "TzhLyks" },
+  "plugins": [
+    { "name": "code-agent-crew", "source": "./plugins/code-agent-crew", "description": "Adaptive solo and multi-agent development with local project memory, app checks and benchmarks. Includes Go backend workflows." }
+  ]
+}

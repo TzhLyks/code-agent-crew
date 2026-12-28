@@ -1,0 +1,138 @@
+{
+  "name": "code-agent-crew",
+  "version": "0.15.0",
+  "description": "Investigate, implement and verify software changes with adaptive agent scheduling, project memory and local experiments.",
+  "author": { "name": "TzhLyks", "url": "https://github.com/TzhLyks" },
+  "repository": "https://github.com/TzhLyks/code-agent-crew",
+  "license": "MIT",
+  "userConfig": {
+    "prompt_history": {
+      "type": "boolean",
+      "title": "Record raw prompts after setup",
+      "description": "Store ordinary prompts and received agent events verbatim in local history. Disable to stop future writes. Existing history is preserved.",
+      "default": false
+    },
+    "review_mode": {
+      "type": "string",
+      "title": "Review mode",
+      "description": "auto, minimal, balanced or strict. Sensitive changes require two independent reviewers.",
+      "default": "auto"
+    },
+    "gateway_retries": {
+      "type": "number",
+      "title": "Gateway retries",
+      "description": "Maximum replacement agent launches per role and phase after a temporary gateway failure. Set to zero for local fallback.",
+      "min": 0,
+      "max": 3,
+      "default": 1
+    },
+    "total_research": {
+      "type": "number",
+      "title": "Shared research limit",
+      "description": "Project lookups across coordinator and agents. Zero selects adaptive limits. Use 20 to 1000 for a fixed limit.",
+      "min": 0,
+      "max": 1000,
+      "default": 0
+    },
+    "research_budget": {
+      "type": "number",
+      "title": "Research budget",
+      "description": "General actions per window. At 30 Crew adapts by complexity and profile. Any other value fixes the general budget.",
+      "min": 5,
+      "max": 200,
+      "default": 30
+    },
+    "match_question_language": {
+      "type": "boolean",
+      "title": "Match question language",
+      "description": "Use the language of the user's question for progress updates and agent reports. When off, use English. Questions and final answers follow the user in both modes.",
+      "default": false
+    },
+    "research_budget_coordinator": {
+      "type": "number",
+      "title": "Research budget for coordinator",
+      "description": "Fixed actions per window, 5 to 200. Zero inherits the general or adaptive budget.",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    "research_budget_scout": {
+      "type": "number",
+      "title": "Research budget for scout",
+      "description": "Fixed actions per window, 5 to 200. Zero inherits the general or adaptive budget.",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    "research_budget_reviewer": {
+      "type": "number",
+      "title": "Research budget for reviewer",
+      "description": "Fixed actions per window, 5 to 200. Zero inherits the general or adaptive budget.",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    "research_budget_safety_reviewer": {
+      "type": "number",
+      "title": "Research budget for safety-reviewer",
+      "description": "Fixed actions per window, 5 to 200. Zero inherits the general or adaptive budget.",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    "research_budget_worker": {
+      "type": "number",
+      "title": "Research budget for worker",
+      "description": "Fixed actions per window, 5 to 200. Zero inherits the general or adaptive budget.",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    "corporate_mode": {
+      "type": "boolean",
+      "title": "Corporate gateway mode",
+      "description": "Limit delegation to two concurrent agents and use role-specific research budgets and a longer quiet interval. Keep the current provider and model.",
+      "default": false
+    },
+    "model_profile": {
+      "type": "string",
+      "title": "Model profile",
+      "description": "advanced, balanced, constrained or custom. This changes delegation and reporting without changing the provider.",
+      "default": "advanced"
+    },
+    "execution_mode": {
+      "type": "string",
+      "title": "Execution mode",
+      "description": "auto, solo or swarm. Review mode controls independent review.",
+      "default": "auto"
+    },
+    "custom_parallel": {
+      "type": "number",
+      "title": "Custom concurrent agents",
+      "description": "Maximum simultaneous agents in the custom profile.",
+      "default": 2,
+      "min": 1,
+      "max": 4
+    },
+    "custom_reminder": {
+      "type": "number",
+      "title": "Custom reminder interval",
+      "description": "Coordinator actions between goal reminders in the custom profile.",
+      "default": 8,
+      "min": 1,
+      "max": 50
+    },
+    "custom_strict": {
+      "type": "boolean",
+      "title": "Custom strict reporting",
+      "description": "Use a fixed report structure and one goal checkpoint at a time in the custom profile.",
+      "default": false
+    },
+    "project_memory": {
+      "type": "boolean",
+      "title": "Project memory",
+      "description": "Remember frequently read project paths and verified observations locally. Turn off to disable automatic reads and writes.",
+      "default": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-labelledby="title description">
+  <title id="title">Code Agent Crew</title>
+  <desc id="description">Three interlocking ribbons form the letter C beside the project name and a branching task graph.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2=".3">
+      <stop stop-color="#0a1424"/><stop offset="1" stop-color="#13213c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94abd6" opacity=".21"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="276" rx="22" fill="url(#back)"/>
+  <rect width="1200" height="276" rx="22" fill="url(#grid)"/>
+  <g transform="translate(45 27) scale(.176)">
+    <path fill="#12edc0" d="M79 634 370 150H884L1080 488H537L599 379H806L750 286H430L218 634Z"/>
+    <path fill="#119af8" d="M79 634H218L430 286H750L806 379H538L307 764L449 1002H672L611 1106H351Z"/>
+    <path fill="#aa7bff" d="M307 764 385 639 550 910H712L789 789H1080L879 1106H611L672 1002H449Z"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="281" y="83" font-family="Consolas,monospace" font-size="17" fill="#44e6c2" letter-spacing="3">CAC  /  PUBLIC BETA</text>
+    <text x="277" y="158" font-weight="700" font-size="70" letter-spacing="-2.6" fill="#f5f9ff">Code Agent Crew</text>
+    <text x="281" y="208" font-size="25" fill="#c4d3ec">Task orchestration for Claude Code and OpenCode</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path stroke="#508ed2" d="M932 138H1128"/>
+    <path stroke="#36caa9" d="M932 138C985 138 971 70 1028 70S1074 138 1128 138"/>
+    <path stroke="#9573e9" d="M932 138C985 138 971 206 1028 206S1074 138 1128 138"/>
+  </g>
+  <g stroke="#13213c" stroke-width="6">
+    <circle cx="932" cy="138" r="12" fill="#d9eaff"/><circle cx="1128" cy="138" r="12" fill="#d9eaff"/>
+    <circle cx="1028" cy="70" r="14" fill="#12edc0"/><circle cx="1028" cy="138" r="14" fill="#119af8"/><circle cx="1028" cy="206" r="14" fill="#aa7bff"/>
+  </g>
+</svg>
