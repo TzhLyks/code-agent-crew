@@ -232,7 +232,7 @@ Doctor separates configured hooks, observed hook activity, current task settings
 /code-agent-crew:diagnose --profile constrained Why did the event arrive twice?
 ```
 
-Solo keeps investigation and implementation with the coordinator. Required independent reviews run one at a time. Sensitive changes require a separate safety review. A missing required verdict leaves the handoff blocked. Swarm permits delegation within the applicable limits. It does not guarantee the provider can launch an agent. Put flags before the task text and before `--implement`.
+Solo keeps investigation and implementation with the coordinator. Required independent reviews run one at a time. Sensitive changes require a separate safety review. A missing required verdict leaves the handoff blocked. Swarm permits delegation within the applicable limits. It does not guarantee the provider can launch an agent. Put flags before the task description. On v0.15.0 put it immediately before the description. See [updating CAC](../README.md#update-cac).
 
 ### Choose a profile for the model
 
