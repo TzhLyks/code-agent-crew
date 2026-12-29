@@ -10,6 +10,8 @@ For example, a request for integration tests and CI wiring can become two indepe
 
 ## Find your way around
 
+[How CAC works inside each host, how to edit skills, and how to tune agent coordination](docs/internals.md)
+
 CAC connects the coding client you already use to a shared task history in the project you are changing. For a first task, run `doctor` to check the installation, then `run --task API-42` followed by your request. Use `status` to find the next step and `stats` to understand how much work the agents and reviewers did. Add the client prefix shown in the [command reference](docs/guide.md#commands).
 
 | Where | What you will find |
